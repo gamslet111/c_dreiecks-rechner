@@ -1,0 +1,41 @@
+# depslib dependency file v1.0
+1491206920 source:c:\users\kilian.pfeifer\onedrive - htbluva st. pölten\fsst code blocks\dreiecksrechner\console.c
+	"console.h"
+	<stdarg.h>
+	<termios.h>
+	<stdio.h>
+	<unistd.h>
+	<windows.h>
+	<conio.h>
+	<time.h>
+	<stdio.h>
+
+1491206913 c:\users\kilian.pfeifer\onedrive - htbluva st. pölten\fsst code blocks\dreiecksrechner\console.h
+	<windows.h>
+	<conio.h>
+
+1634295525 source:c:\users\kilian.pfeifer\onedrive - htbluva st. pölten\fsst code blocks\dreiecksrechner\main.c
+	<stdio.h>
+	<stdlib.h>
+	"console.h"
+
+1491199720 source:c:\users\windows\onedrive - htbluva st. pölten\fsst code blocks\dreiecksrechner\console.c
+	"console.h"
+	<stdarg.h>
+	<termios.h>
+	<stdio.h>
+	<unistd.h>
+	<windows.h>
+	<conio.h>
+	<time.h>
+	<stdio.h>
+
+1491199713 c:\users\windows\onedrive - htbluva st. pölten\fsst code blocks\dreiecksrechner\console.h
+	<windows.h>
+	<conio.h>
+
+1639738001 source:c:\users\windows\onedrive - htbluva st. pölten\fsst code blocks\dreiecksrechner\main.c
+	<stdio.h>
+	<stdlib.h>
+	"console.h"
+
